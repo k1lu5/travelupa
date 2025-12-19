@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488710865742",
+    "project_id": "travellupa-90192",
+    "storage_bucket": "travellupa-90192.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488710865742:android:39487542e3365cb0a3941f",
+        "android_client_info": {
+          "package_name": "com.example.projekakhir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMgZEDgkxNFJhiGPLB6JmQ7BcLVddB0i4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
